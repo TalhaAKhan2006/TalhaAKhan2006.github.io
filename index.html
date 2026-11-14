@@ -2,394 +2,544 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Talha Khan - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Talha Khan - Electrical & Robotics Engineering Student at University of Michigan-Dearborn. Portfolio featuring autonomous karts, AMR robotics, circuit design, and wire harness integration." />
+  <title>Talha Khan | Electrical & Robotics Engineer</title>
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
-
-  <!-- FontAwesome for icons -->
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Bootstrap Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="styles/global.css" />
-  <link rel="stylesheet" href="styles/welcome.css" />
-  <link rel="stylesheet" href="styles/nav.css" />
-  <link rel="stylesheet" href="styles/experience.css" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
   <link rel="stylesheet" href="styles/projects.css" />
-  <link rel="stylesheet" href="styles/skills.css" />
-  <link rel="stylesheet" href="styles/contact.css" />
-  <link rel="stylesheet" href="styles/education.css" />
-  <link rel="stylesheet" href="styles/award.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet" />
-
 </head>
 <body>
-<div id="mouse-glow"></div>
+  <!-- Ambient Interactive Glow Tracker -->
+  <div id="mouse-glow"></div>
 
-  <!-- Navigation Bar -->
-  <nav>
-    <button class="nav-toggle" aria-label="Toggle navigation">
-      <i class="bi bi-list"></i>
-    </button>
-    <ul>
-      <li><a href="#about" class="active">About</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#awards">Awards</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact Me</a></li>
-    </ul>
-  </nav>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Talha Khan Home">
+        <div class="brand-badge">TK</div>
+        <div>
+          <span class="brand-text">Talha Khan</span>
+          <span class="brand-subtitle">Electrical & Robotics Engineer</span>
+        </div>
+      </a>
 
-  <!-- Main Content Container -->
-  <main class="container">
+      <!-- Desktop & Mobile Navigation Links -->
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="experience.html" class="nav-link">Experience & Education</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
 
-    <!-- About Section -->
-    <section class="fade-in-section" id="about">
-        <section id="about" class="about-section">
-          
-          <div class="about-name-image">
-      <span class="cursive-name left-name">Talha</span>
-      
-      <div class="about-image">
-        <img src="Images/IMG_3477.jpg" alt="Talha Khan Photo" />
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a href="Additional_Files/Talha Khan resume.pdf" class="btn btn-outline-cyan btn-sm btn-resume-desktop" download>
+          <i class="bi bi-file-earmark-arrow-down-fill"></i> Resume
+        </a>
+        <button class="nav-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="bi bi-list"></i>
+        </button>
       </div>
-      
-      <span class="cursive-name right-name">Khan</span>
     </div>
-    
-          <div class="about-container">
-            <!-- SVG Illustration -->
-            <div class="about-image">
-              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 675.68 597" id="working-with-laptop">
-                <defs>
-                  <linearGradient id="a" x1="316.23" x2="303.73" y1="161.79" y2="163.86" gradientUnits="userSpaceOnUse">
-                    <stop offset="0" stop-color="#ecc4d7"></stop>
-                    <stop offset=".16" stop-color="#edcbd5"></stop>
-                    <stop offset=".42" stop-color="#efd4d1"></stop>
-                    <stop offset=".7" stop-color="#f2eac9"></stop>
-                  </linearGradient>
-                  <linearGradient xlink:href="#a" id="c" x1="5489.66" x2="5477.15" y1="161.79" y2="163.86" gradientTransform="matrix(-1 0 0 1 5955.09 0)"></linearGradient>
-                  <linearGradient id="b" x1="340.05" x2="342.05" y1="534.48" y2="743.6" gradientUnits="userSpaceOnUse">
-                    <stop offset=".01" stop-opacity="0"></stop>
-                    <stop offset=".26" stop-color="#0d0d12" stop-opacity=".21"></stop>
-                    <stop offset=".77" stop-color="#2f2e40" stop-opacity=".75"></stop>
-                    <stop offset=".99" stop-color="#3f3d56"></stop>
-                  </linearGradient>
-                  <linearGradient xlink:href="#b" id="d" x1="377.47" x2="392.87" y1="312.77" y2="-23.57"></linearGradient>
-                  <linearGradient xlink:href="#b" id="e" x1="199.41" x2="563.94" y1="499.55" y2="499.55"></linearGradient>
-                  <linearGradient id="f" x1="387.17" x2="390.91" y1="581.54" y2="513.37" gradientUnits="userSpaceOnUse">
-                    <stop offset="0" stop-color="#68e1fd"></stop>
-                    <stop offset="1" stop-color="#69b9eb"></stop>
-                  </linearGradient>
-                  <linearGradient xlink:href="#b" id="g" x1="381.57" x2="382.14" y1="528.68" y2="395.54"></linearGradient>
-                  <linearGradient xlink:href="#b" id="h" x1="498.79" x2="75.38" y1="483.91" y2="637.05"></linearGradient>
-                  <linearGradient xlink:href="#b" id="i" x1="384.14" x2="395.38" y1="240.43" y2="548.08"></linearGradient>
-                  <linearGradient xlink:href="#a" id="j" x1="163.66" x2="188.03" y1="615.27" y2="208.03"></linearGradient>
-                  <linearGradient xlink:href="#a" id="k" x1="590.73" x2="617.87" y1="713.7" y2="260.18"></linearGradient>
-                  <linearGradient xlink:href="#a" id="l" x1="385.46" x2="398.21" y1="318.79" y2="105.65"></linearGradient>
-                  <linearGradient xlink:href="#a" id="m" x1="391.3" x2="387.82" y1="5.43" y2="348.28"></linearGradient>
-                  <linearGradient xlink:href="#b" id="n" x1="409.14" x2="311.43" y1="342.81" y2="1053.08"></linearGradient>
-                </defs>
-                <path fill="#68e1fd" d="M376.76 59.35C339.63 81.2 297.63 93 256.27 105.12s-83.2 24.88-119.33 48.35-66.41 59.3-73.45 101.81c-2.59 15.68-2 31.91-6.5 47.16-8.75 29.71-35.08 50.93-48 79.05-17.97 38.9-7.3 86.42 17.3 121.51 32.25 45.94 85.51 73.91 140.39 85.72s111.78 9 167.68 3.88c62.47-5.8 125.63-14.7 183.25-39.6s109.8-67.61 134.31-125.38c16.11-38 27.17-80.59 20.38-121.27-52.84-316.67-272-260.84-295.54-247Z" opacity=".18"></path>
-                <path fill="url(#a)" d="M309.84 147.37a6.42 6.42 0 0 0-5.1 2.13 7.86 7.86 0 0 0-1.44 3.67 22.72 22.72 0 0 0 8.12 21.34c2.07 1.63 4.66 2.93 7.26 2.48a1.36 1.36 0 0 0 .8-.35 1.54 1.54 0 0 0 .29-1.06c.21-7 .38-14.16-2.31-20.58-1.88-4.47-2.02-7.56-7.62-7.63Z" transform="translate(-57.17)"></path>
-                <path fill="url(#c)" d="M471.82 147.37a6.44 6.44 0 0 1 5.11 2.13 8 8 0 0 1 1.43 3.67 22.71 22.71 0 0 1-8.11 21.34c-2.07 1.63-4.67 2.93-7.27 2.48a1.39 1.39 0 0 1-.8-.35 1.59 1.59 0 0 1-.29-1.06c-.21-7-.37-14.16 2.32-20.58 1.87-4.47 2.01-7.56 7.61-7.63Z" transform="translate(-57.17)"></path>
-                <rect width="658.72" height="103.55" x="10.79" y="493.17" fill="#68e1fd" rx="32.74"></rect>
-                <rect width="658.72" height="103.55" x="10.79" y="493.17" fill="url(#b)" rx="32.74" style="isolation:isolate"></rect>
-                <path fill="#68e1fd" d="M264.01 214.77s-77-4.51-110.66 36.59-16.11 234.83-16.11 234.83l355.72 8.1 14.48-219.18c1.43-46.23-54.05-60.55-112.56-60.36h-3.06c-102.99 1.05-127.81.02-127.81.02Z"></path>
-                <path fill="url(#d)" d="M321.18 214.77s-77-4.51-110.66 36.59-16.11 234.83-16.11 234.83l355.72 8.1 14.48-219.18c1.43-46.23-54.05-60.55-112.56-60.36h-3.06c-102.99 1.05-127.81.02-127.81.02Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="#68e1fd" d="M202.21 223.93s-63.36 0-123.9 157.77l77.66 35.24 39.16-48.78ZM461.31 223.93s63.36 0 123.9 157.77l-77.66 35.24-39.16-48.78Z"></path>
-                <path fill="#fff" d="M115.83 385.14a14 14 0 0 1-6.66-19c15.92-31.71 64.67-106 97.76-110.38 41.45-5.51 88.7-11.28 88.7-11.28s143.58-2.62 167.43 14c18.67 13 61 68.48 84.06 99.27 5.33 7.13 3.34 20.21-4.74 24l-57 46.21a14.13 14.13 0 0 0-4.85 3.72l-38.25 45.72a14 14 0 0 1-11.45 5l-200.87-9.91a14 14 0 0 1-12.51-9.25l-23.8-66.06a14 14 0 0 0-25.45-2.07 14 14 0 0 1-18.17 5.89Z" opacity=".24"></path>
-                <rect width="658.72" height="103.55" x="16.96" y="473.44" fill="#68e1fd" rx="32.74"></rect>
-                <path fill="#1d2741" d="M66.47 510.83c2.49 1.56 5.43 1.63 8.24 1.68l51.88.74a50.53 50.53 0 0 0-9.71 6.87c-11.5 10.34-4.59 29.4 10.87 29.93 117.45 4 235 2.61 352.48 1.22 18.34-.22 36.75-.44 55-2.31a15 15 0 0 0 10.65-23.75 6.63 6.63 0 0 1 5.44-9c19.18-2.23 39-1.52 58-4.77 3.75-.64 8.13-1.82 9.65-6 1-2.59.43-5.6-.39-8.25-3.85-12.33-13.86-20.78-24.45-24.56s-21.85-3.58-32.9-3.36L126.97 478c-15 .3-39.15-5-53.22 1.41-8.81 4.03-19.8 23.59-7.28 31.42Z" opacity=".18"></path>
-                <path fill="url(#e)" d="M216.13 527.12 200.58 484s-6.36-7.34 10.6-10.6 345.12 0 345.12 0l7.64 53.68Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="url(#f)" d="M563.94 527.12v4.44a13.38 13.38 0 0 1-13.38 13.38h-321a13.38 13.38 0 0 1-13.38-13.38v-4.44a13.35 13.35 0 0 1 13.38-13.39h321a13.35 13.35 0 0 1 13.38 13.39Z" transform="translate(-57.17)"></path>
-                <path fill="#68e1fd" d="M506.21 523.25a13.4 13.4 0 0 1-12.82 9.51h-321a13.4 13.4 0 0 1-12.82-9.51 13.4 13.4 0 0 1 12.82-9.52h321a13.4 13.4 0 0 1 12.82 9.52Z"></path>
-                <path fill="url(#g)" d="M216.13 527.12 200.58 484s-6.36-7.34 10.6-10.6 345.12 0 345.12 0l7.64 53.68Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="url(#h)" d="M563.38 523.25a13.4 13.4 0 0 1-12.82 9.51h-321a13.4 13.4 0 0 1-12.82-9.51 13.4 13.4 0 0 1 12.82-9.52l326.79-5.42c6 0 5.36 9.43 7.03 14.94Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="#68e1fd" d="M499.13 309.22v185.07a19.44 19.44 0 0 1-19.44 19.44H186.04a19.42 19.42 0 0 1-19.44-19.44V309.22a19.44 19.44 0 0 1 19.44-19.44h293.65a19.42 19.42 0 0 1 19.44 19.44Z"></path>
-                <path fill="url(#i)" d="M556.3 309.22v185.07a19.44 19.44 0 0 1-19.44 19.44H243.21a19.42 19.42 0 0 1-19.44-19.44V309.22a19.44 19.44 0 0 1 19.44-19.44h293.65a19.42 19.42 0 0 1 19.44 19.44Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="#68e1fd" d="M499.13 309.22V494.3a19.38 19.38 0 0 1-8.42 16 .91.91 0 0 1-.16.11 19.16 19.16 0 0 1-9.81 3.29H186.03a19.33 19.33 0 0 1-8.25-1.85 19.23 19.23 0 0 1-1.85-8.26V318.55a19.44 19.44 0 0 1 19.44-19.44h293.65a19.3 19.3 0 0 1 8.26 1.84 19.24 19.24 0 0 1 1.85 8.27Z"></path>
-                <path fill="url(#j)" d="M150.56 388.54s-33.79 57.12-29.44 78.87 102.65 13.92 102.65 13.92v-52.21h-20.85l10.22-12.18Z" transform="translate(-57.17)"></path>
-                <path fill="url(#k)" d="M627.3 388.54s29 64.08 29.85 77.13-5.78 18.4-32.47 21.82-68.38 0-68.38 0V423l14.51-.87-6.09-5.22Z" transform="translate(-57.17)"></path>
-                <path fill="url(#l)" d="M352.76 233.84s-.94 22.09 17.72 36 40 .45 45.19-8.69 12.9-31.36 12.9-31.36Z" transform="translate(-57.17)"></path>
-                <path fill="url(#m)" d="M313 143s6.64 84.82 57.49 100.07S464 204.72 468.32 143s-36-117.69-90.2-106.26S305.61 105.73 313 143Z" transform="translate(-57.17)"></path>
-                <path fill="#3f3d56" d="M434.02 100.44c1.19 4.42 0 9.1-1.44 13.44a125 125 0 0 1-23.82 42.19c.28-1.7.52-3.42.71-5.13a111.57 111.57 0 0 0-2.79-40.61c-7.66-3.33-15.76 6-24 4.55-7.34-1.25-10.71-10-17.2-13.69s-15-1.29-21.41 2.61-12.13 9.23-19.17 11.92c-16.12 6.13-33.62-3.14-48.36-12.1l-2.85 10.07h-.86l-1.75.07a15.27 15.27 0 0 0-13.92 10.62c-3.23 10-1.36 18.54.25 30.72.12.9.77 5 1.07 5.88-10-16.38-20.27-39-16-57.66a88.46 88.46 0 0 0 2-9c.51-4.25-.2-8.54-.45-12.81-.61-10.32 1.86-21.39 9.27-28.61 17.59-17.1 32-40.45 55.25-48.29a91.14 91.14 0 0 1 71.32 6c11 5.9 20.59 14 30.12 22C417.25 38.76 424.58 45 429.63 53s7.59 18.11 4.37 27c-1.3 3.6-3.53 7.08-3.27 10.89.23 3.33 2.4 6.27 3.29 9.55Z"></path>
-                <path fill="#fff" d="M419.6 131.33c-2.91 6.73-5.95 13.64-10.13 19.61a111.57 111.57 0 0 0-2.79-40.61c-7.66-3.33-15.76 6-24 4.55-7.34-1.25-10.71-10-17.2-13.69s-15-1.29-21.41 2.61-12.13 9.23-19.17 11.92c-16 6.09-33.39-3-48.06-11.92-.73-6.49 13.61-12.45 37.48-3.17 19.58 7.62 37-27.84 62.2-18.17 2.87 1.11 4.4 4.46 7.27 5.59 4 1.56 8.39.32 12.61-.28s9.28-.11 11.53 3.52c1.72 2.78 1.11 6.37 1.89 9.55s4.76 6.13 7.09 3.84a68.71 68.71 0 0 1 .81 15.16 13.91 13.91 0 0 1 5.55-4.26c.71 5.42-1.5 10.74-3.67 15.75ZM261.26 114.18c-5.94 12.44-6.32 33.53-2.76 46.83-2.65-6.48-7.94-19-9.5-25.87-1.34-5.83-2.11-12.5 1.42-17.34a17.27 17.27 0 0 0 2.43-3.48 14.29 14.29 0 0 0 .63-3.2c.55-3.53 3.1-7.32 6.67-7.14a8.63 8.63 0 0 1 4 1.58c2.15 1.37 8.32 4.93 8.71 8.16Z" opacity=".24"></path>
-                <path fill="url(#n)" d="M555.94 494.3s-1 10.42-8.42 16a.91.91 0 0 1-.16.11 17.33 17.33 0 0 1-9.81 3.29H242.84a19.41 19.41 0 0 1-8.26-1.85 19.37 19.37 0 0 1-1.84-8.26v-97.17Z" style="isolation:isolate" transform="translate(-57.17)"></path>
-                <path fill="#fff" d="M205.83 511h-28l-1.85-26.75v-165.7a19.44 19.44 0 0 1 19.44-19.44h71.33s-74.92.26-78.37 16.89 0 183.6 0 183.6-3.47 8.8 17.45 11.4Z" opacity=".24"></path>
-              </svg>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="hero-status-pill">
+            <span class="status-indicator"></span>
+            <span>B.S. Electrical Engineering @ UM-Dearborn</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering <span class="gradient-text">Autonomous Systems</span> & Embedded Hardware
+          </h1>
+
+          <p class="hero-subtitle">
+            Hi, I’m <strong>Talha Khan</strong>. I design and build reliable robotics solutions, embedded systems, and precision wire harnesses. From national award-winning autonomous karts to custom circuit architectures, I engineer technology that solves real-world challenges.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary btn-lg">
+              <i class="bi bi-grid-3x3-gap-fill"></i> View Projects
+            </a>
+            <a href="about.html" class="btn btn-secondary btn-lg">
+              <i class="bi bi-person-fill"></i> About My Journey
+            </a>
+            <a href="Additional_Files/Talha Khan resume.pdf" class="btn btn-outline-cyan btn-lg" download>
+              <i class="bi bi-download"></i> Download Resume
+            </a>
+          </div>
+
+          <!-- Key Quantitative Metrics -->
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">3+ Years</span>
+              <span class="metric-label">Robotics Leadership</span>
             </div>
-    
-            <!-- About Text -->
-            <div class="about-text">
-              <h2>Welcome!</h2>
-              <p>
-                I’m glad you’re here. This space is where I share a bit about my journey, passions, and the work I do. Whether you’re a colleague, 
-                a potential collaborator, or just exploring, I hope you’ll find something that resonates with you. I’m always open to new opportunities, 
-                ideas, and meaningful conversations—so feel free to connect!
+            <div class="metric-item">
+              <span class="metric-value">2x</span>
+              <span class="metric-label">National Grand Prix Awards</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4+</span>
+              <span class="metric-label">Flagship Projects</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">UMD</span>
+              <span class="metric-label">Electrical Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Profile Card -->
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-image-wrap">
+              <img src="Images/IMG_3477.jpg" alt="Talha Khan - Electrical & Robotics Engineer" />
+              <div class="hero-card-overlay">
+                <span class="hero-card-name">Talha Khan</span>
+                <span class="hero-card-role">Robotics & Embedded Systems</span>
+              </div>
+            </div>
+
+            <!-- Floating Micro-Badges -->
+            <div class="floating-badge badge-top-left">
+              <i class="bi bi-cpu"></i>
+              <div class="floating-badge-text">
+                <span class="floating-badge-title">Intelligent Systems Club</span>
+                <span class="floating-badge-subtitle">Assistant Electrical Engineer</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-right">
+              <i class="bi bi-trophy-fill" style="color: #fbbf24;"></i>
+              <div class="floating-badge-text">
+                <span class="floating-badge-title">AKS National Grand Prix</span>
+                <span class="floating-badge-subtitle">2025 Engineering & 2026 3rd Place</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Snapshot Section -->
+    <section class="section-wrapper reveal-on-scroll" style="background: rgba(12, 22, 38, 0.4); border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; align-items: center;">
+          <div>
+            <div class="section-tag"><i class="bi bi-compass"></i> Engineering Philosophy</div>
+            <h2 class="section-title">Built on Hands-on Execution & Rigorous Problem Solving</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.25rem;">
+              Growing up in Michigan, surrounded by a rich tradition of engineering innovation, I developed an early fascination with how systems function and interact. This passion drives my work in electrical and robotics engineering.
+            </p>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.75rem;">
+              Whether fabricating noise-immune wire harnesses for collegiate autonomous karts, programming microcontrollers for line-following AMRs, or mentoring the next generation of engineers in FIRST Robotics, I focus on clean integration, precision schematics, and dependable performance.
+            </p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="about.html" class="btn btn-outline-cyan">
+                Read Full Background & Skills <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="experience.html" class="btn btn-secondary">
+                View Experience & Education
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Highlight Card -->
+          <div class="glass-card">
+            <h3 style="color: var(--accent-cyan); font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+              <i class="bi bi-mortarboard-fill"></i> Academic & Focus Areas
+            </h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem; color: var(--text-secondary);">
+              <li style="display: flex; gap: 0.75rem;">
+                <i class="bi bi-check-circle-fill" style="color: var(--accent-cyan); margin-top: 4px;"></i>
+                <div>
+                  <strong style="color: var(--text-primary);">University of Michigan - Dearborn</strong>
+                  <div style="font-size: 0.9rem;">B.S. in Electrical Engineering (2024 - Present) • Autonomous Systems & Embedded Controls</div>
+                </div>
+              </li>
+              <li style="display: flex; gap: 0.75rem;">
+                <i class="bi bi-check-circle-fill" style="color: var(--accent-cyan); margin-top: 4px;"></i>
+                <div>
+                  <strong style="color: var(--text-primary);">Wayne County Community College District</strong>
+                  <div style="font-size: 0.9rem;">Associate Degree in Science (2021 - 2024) • Electronics & Engineering Fundamentals</div>
+                </div>
+              </li>
+              <li style="display: flex; gap: 0.75rem;">
+                <i class="bi bi-check-circle-fill" style="color: var(--accent-cyan); margin-top: 4px;"></i>
+                <div>
+                  <strong style="color: var(--text-primary);">Core Competencies</strong>
+                  <div style="font-size: 0.9rem;">Wire Harnessing, Analog & Digital Circuits, Autodesk Fusion 360, C/C++, Python, Rapid Prototyping</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Showcase -->
+    <section class="section-wrapper reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="bi bi-lightning-charge-fill"></i> Selected Works</div>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+          <p class="section-desc">
+            Explore dedicated project case studies detailing system schematics, wire harness assemblies, CAD modeling, and autonomous navigation.
+          </p>
+        </div>
+
+        <div class="project-card-grid">
+          <!-- Project 1: Project Phoenix -->
+          <article class="project-preview-card">
+            <div class="project-banner-wrap">
+              <img src="Images/ISC.png" alt="Project Phoenix - Intelligent Systems Club" />
+              <div class="project-badge-overlay">
+                <span class="badge-tag badge-award"><i class="bi bi-trophy-fill"></i> Award Winner</span>
+                <span class="badge-tag">Robotics</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-affiliation">Intelligent Systems Club • UM-Dearborn</span>
+              <h3 class="project-card-title">Project Phoenix</h3>
+              <p class="project-card-desc">
+                Autonomous lane-detecting kart built for the Autonomous Karting Series (AKS) National Grand Prix. Led the construction and integration of the mission-critical wire harness, sensor power distribution, and schematic routing.
               </p>
-              <a href="Additional_Files/Talha Khan resume.pdf" class="download-btn" download>My Resume</a>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Wire Harnessing</span>
+                <span class="tech-chip">Schematic Design</span>
+                <span class="tech-chip">Autonomous Karting</span>
+                <span class="tech-chip">Power Distribution</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="projects/project-phoenix.html" class="project-link-cta">
+                  View Case Study <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="http://www.iscumd.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="Visit Club Site">
+                  <i class="bi bi-box-arrow-up-right"></i> Club Site
+                </a>
+              </div>
             </div>
-          </div>
-        </section>
-    </section>
-    <section class="fade-in-section">
-      <h3>About Me</h3>
-      <p>
-        I'm Talha Khan. I'm an aspiring electrical and robotics engineer with a strong passion for embedded systems, automation, and designing innovative robotics solutions.
-      </p>
-      <p>
-        Growing up in Michigan, surrounded by a rich tradition of engineering and innovation, I developed an early fascination with how things work and how technology can solve real-world problems. This passion has driven me to pursue a Bachelor of Science in Electrical Engineering, focusing on robotics, control systems, and embedded programming.
-      </p>
-      <p>
-        I combine hands-on technical skills with creative problem-solving to build autonomous robots and smart systems. Throughout my academic and extracurricular journey, I've led teams, mentored peers, and contributed to projects that bring ideas to life, especially in competitive robotics and autonomous vehicle design.
-      </p>
-    </section>
-    <!-- Education Section -->
-    <section class="fade-in-section" id="education">
-      <h2>Education</h2>
-    
-      <div class="edu-row">
-        <a href="https://umdearborn.edu/" class="project-card" target="_blank">
-          <div class="edu-bubble">
-            <div class="edu-image">
-              <img src="Images/UMD.png" alt="UM-Dearborn Logo">
-            </div>
-            <div class="edu-text">
-              <h3>University of Michigan - Dearborn</h3>
-              <h5 class="edu-caption">Bachelor of Science in Electrical Engineering</h5>
-              <p>Pursuing a degree focused on embedded systems, robotics, and control systems.</p>
-              <span class="edu-date">2024 - Present</span>
-            </div>
-          </div>
-        </a>
-      </div>
-    
-      <div class="edu-row">
-        <a href="https://www.wcccd.edu/" class="project-card" target="_blank">
-          <div class="edu-bubble">
-            <div class="edu-image">
-              <img src="Images/WCCCD.png" alt="WCCCD Logo">
-            </div>
-            <div class="edu-text">
-              <h3>Wayne County Community College District</h3>
-              <h5 class="edu-caption">Associate Degree in Science</h5>
-              <p>Coursework emphasizing electronics, programming, and engineering fundamentals.</p>
-              <span class="edu-date">2021 - 2024</span>
-            </div>
-          </div>
-        </a>
-      </div>
-    
-      <div class="edu-row">
-        <a href="https://www.nhaschools.com/schools/canton-prep-high-school/en" class="project-card" target="_blank">
-          <div class="edu-bubble">
-            <div class="edu-image">
-              <img src="Images/CPHS.jpg" alt="CPHS Logo">
-            </div>
-            <div class="edu-text">
-              <h3>Canton Preparatory High School</h3>
-              <h5 class="edu-caption">High School Diploma with Honors</h5>
-              <p>Actively involved in STEM clubs and robotics competitions.</p>
-              <span class="edu-date">2020 - 2024</span>
-            </div>
-          </div>
-        </a>
-      </div>
-  </section>
+          </article>
 
-    <!-- Experience Section -->
-    <section class="fade-in-section" id="experience">
-      <h2>Experience</h2>
-    
-      <div class="experience-item">
-        <h3>Assistant Electrical Engineer — Intelligent Systems Club</h3>
-        <span>2025 - Present</span>
-        <p>Assembled the wire harness for Project Phoenix, ensuring proper routing and secure connections. Collaborated with team members to integrate electrical 
-          components, maintaining system reliability and performance. Followed technical schematics to organize and install wiring efficiently, optimizing functionality.</p>
-      </div>
-    
-      <div class="experience-item">
-        <h3>Team Captain — FIRST Robotics Competition (Team 6190)</h3>
-        <span>2022 - 2024</span>
-        <p>Led a team in designing and constructing a competition-ready robot to complete complex challenges. Developed hands-on experience with mechanical design, electrical 
-          systems, and fabrication techniques. Collaborated with teammates to strategize, troubleshoot, and optimize robot performance. Gained practical exposure to STEM 
-          concepts, problem-solving, and project management in a fast-paced environment.</p>
-      </div>
-    
-      <div class="experience-item">
-        <h3>Mentor — FIRST Robotics Competition (Team 6190)</h3>
-        <span>2024 - Present</span>
-        <p>Directed and guided a team in designing and assembling a competition-grade robot to tackle intricate engineering challenges. Facilitated hands-on workshops focused on 
-          mechanical design, electrical integration, and fabrication techniques to strengthen team expertise. Organized and led instructional sessions, mentoring high school 
-          students in mechanical systems, critical thinking, and teamwork.</p>
-      </div>
-    
-      <div class="experience-item">
-        <h3>Electronics Tester — Paymore Electronics</h3>
-        <span>2024</span>
-        <p>Diagnosed, repaired, and optimized laptops, gaming consoles, and other electronics for resale. Conducted hardware/software repairs and quality assurance to maximize 
-          performance and value. Managed inventory, analyzed market trends, and implemented pricing strategies to drive sales. Met daily quotas in a fast-paced environment while 
-          maintaining high-quality standards.</p>
-      </div>
-    </section>
+          <!-- Project 2: Autonomous Mobile Robot (AMR) -->
+          <article class="project-preview-card">
+            <div class="project-banner-wrap">
+              <img src="Images/AMR.jpg" alt="Autonomous Mobile Robot - AMR" />
+              <div class="project-badge-overlay">
+                <span class="badge-tag">R&D / Prototyping</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-affiliation">Research & Design</span>
+              <h3 class="project-card-title">Autonomous Mobile Robot (AMR)</h3>
+              <p class="project-card-desc">
+                Designed and prototyped a compact line-following AMR equipped with ultrasonic sensors for autonomous obstacle avoidance. Focused on custom Fusion 360 CAD modeling, weight distribution, and sensor packaging.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Autodesk Fusion 360</span>
+                <span class="tech-chip">Ultrasonic Sensing</span>
+                <span class="tech-chip">Line Following</span>
+                <span class="tech-chip">Embedded Control</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="projects/autonomous-mobile-robot.html" class="project-link-cta">
+                  View Case Study <i class="bi bi-arrow-right"></i>
+                </a>
+                <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="bi bi-gear-fill"></i> CAD & Control</span>
+              </div>
+            </div>
+          </article>
 
-    <!-- Projects Section -->
-    <section class="fade-in-section" id="projects">
-      <h2>Projects</h2>
-    
-      <div class="project-row">
-        <div class="project-bubble">
-          <img src="Images/ISC.png" alt="ISC" class="project-image" />
-          <div class="project-text">
-            <h3>Project Phoenix</h3>
-            <h5 class="project-caption">Intelligent Systems Club</h5>
-            <p>Took initiative in leading the construction and integration of the wire harness for Project Phoenix, an autonomous lane-detecting robot for the Autonomous Karting Series, within the Intelligent Systems Club at the University of Michigan-Dearborn.</p>
-            <a href="http://www.iscumd.com/" target="_blank" class="project-btn">Visit Project</a>
-            <a href="https://www.instagram.com/umd_isc/" target="_blank" class="project-btn">Instagram</a>
-          </div>              
+          <!-- Project 3: Adaptive Light Systems -->
+          <article class="project-preview-card">
+            <div class="project-banner-wrap">
+              <img src="Images/CdSCircuit.jpg" alt="Adaptive Light Systems Circuit Prototype" />
+              <div class="project-badge-overlay">
+                <span class="badge-tag">Sustainable Hardware</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-affiliation">University of Michigan PIPE Project</span>
+              <h3 class="project-card-title">Adaptive Light Systems</h3>
+              <p class="project-card-desc">
+                Designed and implemented an energy-efficient autonomous illumination circuit utilizing a CdS photoconductive sensor and Op-Amp voltage divider, yielding projected 30–35% power savings and enhanced safety.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Op-Amp Comparators</span>
+                <span class="tech-chip">CdS Photocell</span>
+                <span class="tech-chip">Circuit Design</span>
+                <span class="tech-chip">Energy Efficiency</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="projects/adaptive-light-systems.html" class="project-link-cta">
+                  View Case Study <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="https://www.linkedin.com/pulse/innovating-sustainable-electronics-adaptive-light-systems-talha-khan-bgtfc/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="Read Article">
+                  <i class="bi bi-linkedin"></i> Article
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: FIRST Robotics Competition -->
+          <article class="project-preview-card">
+            <div class="project-banner-wrap">
+              <img src="Images/FIRST-Icon.png" alt="FIRST Robotics Competition Team 6190" />
+              <div class="project-badge-overlay">
+                <span class="badge-tag">Leadership & Mentorship</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-affiliation">FRC Team 6190</span>
+              <h3 class="project-card-title">FIRST Robotics Competition</h3>
+              <p class="project-card-desc">
+                Served as Team Captain (2022-2024) and current Mentor (2024-Present). Spearheaded robot fabrication, electrical routing, real-time match troubleshooting, and conducted student workshops on engineering fundamentals.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Team Captain</span>
+                <span class="tech-chip">Electrical Integration</span>
+                <span class="tech-chip">Mechanical Fab</span>
+                <span class="tech-chip">Technical Mentorship</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="projects/first-robotics.html" class="project-link-cta">
+                  View Case Study <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="https://www.firstinspires.org/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="FIRST Inspires">
+                  <i class="bi bi-box-arrow-up-right"></i> FIRST
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
-      </div>
-    
-      <div class="project-row">
-        <div class="project-bubble">
-          <img src="Images/AMR.jpg" alt="Autonomous Mobile Robot" class="project-image" />
-          <div class="project-text">
-            <h3>Autonomous Mobile Robot</h3>
-            <h5 class="project-caption">Research and Design</h5>
-            <p>Designed and prototyped a compact line-following Autonomous Mobile Robot equipped with ultrasonic sensors for obstacle avoidance, with heavy emphasis on CAD modeling for precise component integration for competition use.</p>
-          </div>
-        </div>
-      </div>
 
-      <div class="project-row">
-        <div class="project-bubble">
-          <img src="Images/FIRST-Icon.png" alt="First Robotics Competition" class="project-image" />
-          <div class="project-text">
-            <h3>First Robotics Competition</h3>
-            <h5 class="project-caption">High School Robotics</h5>
-            <p>Led and mentored team members in the design and construction of robots for the FIRST Robotics Competition, fostering technical growth and collaboration.</p>
-            <a href="https://www.firstinspires.org/" target="_blank" class="project-btn">Visit Project</a>
-          </div>              
+        <div style="text-align: center; margin-top: 3.5rem;">
+          <a href="projects.html" class="btn btn-primary btn-lg">
+            <i class="bi bi-collection-fill"></i> Browse Full Projects Directory
+          </a>
         </div>
-      </div>
-
-      <div class="project-row">
-        <div class="project-bubble">
-          <img src="Images/CdSCircuit.jpg" alt="Custom Circuit and Prototype" class="project-image" />
-          <div class="project-text">
-            <h3>Adaptive Light Systems</h3>
-            <h5 class="project-caption">Univeristy Of Michigan PIPE Project</h5>
-            <p>Designed and implemented an energy-efficient Adaptive Light System for automatic illumination using a CdS light sensor and Op-Amp-based voltage divider, achieving projected 30–35% energy savings while enhancing safety and ease of installation, with emphasis on practical circuit design and real-world application.</p>
-            <a href="https://www.linkedin.com/pulse/innovating-sustainable-electronics-adaptive-light-systems-talha-khan-bgtfc/?trackingId=iFn2524J%2Fbx66WkLa885gQ%3D%3D/" target="_blank" class="project-btn">Visit Post</a>
-          </div>              
-        </div>
-      </div>
-  </section>
-
- <!-- Awards --> <!-- Used "experience-item" class becuase I'm Lazy -->
-    <section class="fade-in-section" id="awards">
-      <h2>Awards</h2>
-    
-      <div style="text-align: center;" class="experience-item">
-        <h3>2025 Engineering Award</h3>
-         <span>Autonomous Karting Series 2025 National Grand Prix</span>
-        <div >
-          <img src="Images/2025engr.png" alt="2025 Engineering Award" class="award-image" />
-        </div>
-        <p>The Intelligent Systems Club earned the Engineering Award at the 2025 AKS National Grand Prix in recognition of the team's outstanding engineering design, system integration, and technical innovation. This award reflects the dedication of students across electrical, mechanical, and software disciplines who collaborated to develop a reliable and competitive autonomous kart platform. The achievement highlights ISC's commitment to engineering excellence and continuous improvement throughout the design and testing process.</p>
-      </div>
-
-      <div style="text-align: center;" class="experience-item">
-        <h3>2026 Third Place Finish</h3>
-         <span>Autonomous Karting Series 2026 National Grand Prix</span>
-        <div >
-          <img src="Images/20263rd.png" alt="2026 Third Place Finish" class="award-image" />
-        </div>
-        <p>At the 2026 AKS National Grand Prix, the Intelligent Systems Club secured a 3rd Place overall finish against university teams from across the country. This result represents the culmination of months of design, manufacturing, testing, and validation efforts. Through strong teamwork and technical execution, the club successfully delivered a high-performing autonomous kart capable of competing at the national level, demonstrating the growth and capabilities of ISC's student engineers.</p>
-      </div>
-
-      <!-- Skills Section -->
-    <section class="fade-in-section" id="skills">
-      <h2>Skills</h2>
-      <div class="skills-list">
-        <div class="skill">C/C++</div>
-        <div class="skill">Python</div> 
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">CAD (Fusion 360)</div>
-        <div class="skill">MakerBot Splicing</div>
-        <div class="skill">Linux Development</div>
-        <div class="skill">MySQL</div>
-        <div class="skill">Microsoft Office</div>
-        <div class="skill">PowerPoint</div>
-        <div class="skill">Word</div>
-        <div class="skill">Excel</div>
-        <div class="skill">Robotics</div>
-        <div class="skill">Problem Scoping</div>
-        <div class="skill">Problem Solving</div>
-        <div class="skill">Electrical Design</div>
-        <div class="skill">Mechanical Design</div>
-        <div class="skill">Project Management</div>
-        <div class="skill">Team Leadership</div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="fade-in-section" id="contact">
-      <h2>Contact</h2>
-      <p class="reach-out-text">Feel free to reach out!</p>
-      <div class="download-bottom">
-        <a href="Additional_Files/Talha Khan resume.pdf" class="download-btn" download>Download Resume</a>
-      </div>
-    
-      <div class="contact-grid">
-        <!-- Facebook -->
-        <a href="https://www.facebook.com/profile.php?id=61568859617751" target="_blank" class="contact-entry social-icon facebook" aria-label="Facebook">
-          <i class="bi bi-facebook"></i>
-        </a>
-    
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/talha_a._khan/" target="_blank" class="contact-entry social-icon instagram" aria-label="Instagram">
-          <i class="bi bi-instagram"></i>
-        </a>
-    
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/talha-khan-27b332297/" target="_blank" class="contact-entry social-icon linkedin" aria-label="LinkedIn">
-          <i class="bi bi-linkedin"></i>
-        </a>
-    
-        <!-- Email -->
-        <a href="mailto:EE.TalhaKhan@gmail.com" class="contact-entry social-icon email" aria-label="Email">
-          <i class="bi bi-envelope-fill"></i>
-        </a>
-    
-        <!-- GitHub -->
-        <a href="https://github.com/TalhaAKhan2006" target="_blank" class="contact-entry social-icon github" aria-label="GitHub">
-          <i class="bi bi-github"></i>
-        </a>
-      </div>
+    <!-- Awards & National Recognition Section -->
+    <section class="section-wrapper reveal-on-scroll">
+      <div class="container">
+        <div class="awards-banner-card">
+          <div style="margin-bottom: 2rem;">
+            <div class="section-tag" style="background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.35); color: #fbbf24;">
+              <i class="bi bi-award-fill"></i> National Competition Accolades
+            </div>
+            <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); color: var(--text-primary);">
+              Recognized at the Autonomous Karting Series National Grand Prix
+            </h2>
+            <p style="color: var(--text-secondary); max-width: 700px; margin-top: 0.5rem;">
+              Demonstrating excellence in autonomous vehicle design, electrical system integration, and collaborative execution against collegiate teams nationwide.
+            </p>
+          </div>
 
+          <div class="awards-grid">
+            <!-- Award 1 -->
+            <div class="award-item-card">
+              <div class="award-thumb-wrap">
+                <img src="Images/2025engr.png" alt="2025 Engineering Award - Autonomous Karting Series" />
+              </div>
+              <span class="award-badge-pill"><i class="bi bi-trophy-fill"></i> Engineering Award</span>
+              <h3 class="award-title">2025 Engineering Award</h3>
+              <span class="award-series">Autonomous Karting Series 2025 National Grand Prix</span>
+              <p class="award-desc">
+                Awarded to the Intelligent Systems Club for outstanding engineering design, system integration, and technical innovation. Recognizes meticulous cross-disciplinary execution across electrical, mechanical, and software disciplines.
+              </p>
+            </div>
+
+            <!-- Award 2 -->
+            <div class="award-item-card">
+              <div class="award-thumb-wrap">
+                <img src="Images/20263rd.png" alt="2026 Third Place Finish - Autonomous Karting Series" />
+              </div>
+              <span class="award-badge-pill"><i class="bi bi-award-fill"></i> National Podium</span>
+              <h3 class="award-title">2026 Third Place Finish</h3>
+              <span class="award-series">Autonomous Karting Series 2026 National Grand Prix</span>
+              <p class="award-desc">
+                Secured an overall 3rd Place national finish against elite university engineering teams. Represents months of rigorous hardware manufacturing, wiring harness validation, sensor tuning, and high-speed autonomous track performance.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- Technical Skills Overview -->
+    <section class="section-wrapper reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="bi bi-tools"></i> Capabilities</div>
+          <h2 class="section-title">Core Technical Competencies</h2>
+          <p class="section-desc">
+            A balanced foundation of electrical hardware design, embedded software, 3D CAD modeling, and collaborative leadership.
+          </p>
+        </div>
+
+        <div class="skills-category-grid">
+          <!-- Category 1 -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="bi bi-cpu"></i></div>
+              <h3 class="skill-cat-title">Embedded & Hardware</h3>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="skill-pill">Wire Harnessing</span>
+              <span class="skill-pill">Circuit Schematics</span>
+              <span class="skill-pill">Sensor Integration</span>
+              <span class="skill-pill">Op-Amp Circuits</span>
+              <span class="skill-pill">Power Distribution</span>
+              <span class="skill-pill">Hardware Diagnostics</span>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="bi bi-code-slash"></i></div>
+              <h3 class="skill-cat-title">Software & Systems</h3>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="skill-pill">C / C++</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Linux Development</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">HTML / CSS / JS</span>
+              <span class="skill-pill">Git Version Control</span>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="bi bi-layers-half"></i></div>
+              <h3 class="skill-cat-title">Design & Prototyping</h3>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="skill-pill">Autodesk Fusion 360</span>
+              <span class="skill-pill">3D CAD Modeling</span>
+              <span class="skill-pill">MakerBot Slicing</span>
+              <span class="skill-pill">Rapid 3D Printing</span>
+              <span class="skill-pill">Mechanical Fabrication</span>
+              <span class="skill-pill">Quality Assurance</span>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="bi bi-people-fill"></i></div>
+              <h3 class="skill-cat-title">Leadership & Practices</h3>
+            </div>
+            <div class="skill-tags-cloud">
+              <span class="skill-pill">Team Leadership</span>
+              <span class="skill-pill">Technical Mentorship</span>
+              <span class="skill-pill">Project Management</span>
+              <span class="skill-pill">Problem Scoping</span>
+              <span class="skill-pill">Cross-Team Collaboration</span>
+              <span class="skill-pill">Public Presentation</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <a href="about.html" class="btn btn-outline-cyan">
+            Explore Detailed Skill Matrix & Background <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Contact CTA Section -->
+    <section class="section-wrapper reveal-on-scroll" style="background: linear-gradient(180deg, transparent 0%, rgba(12, 22, 38, 0.7) 100%);">
+      <div class="container" style="text-align: center; max-width: 800px;">
+        <div class="section-tag"><i class="bi bi-envelope-check"></i> Connect</div>
+        <h2 style="font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1.25rem;">
+          Interested in Collaborating or Exploring Opportunities?
+        </h2>
+        <p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2rem;">
+          I’m always open to discussing engineering roles, robotics projects, research initiatives, and technical ideas. Feel free to connect or drop a message!
+        </p>
+        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <a href="mailto:EE.TalhaKhan@gmail.com" class="btn btn-primary btn-lg">
+            <i class="bi bi-envelope-fill"></i> Send an Email
+          </a>
+          <a href="https://www.linkedin.com/in/talha-khan-27b332297/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+            <i class="bi bi-linkedin"></i> Connect on LinkedIn
+          </a>
+          <a href="contact.html" class="btn btn-outline-cyan btn-lg">
+            Contact Details & Socials <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
-   <div class="email-display">
-      <a href="mailto:EE.TalhaKhan@gmail.com">EE.TalhaKhan@gmail.com</a>
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand-logo">
+          <div class="brand-badge">TK</div>
+          <div>
+            <span class="brand-text">Talha Khan</span>
+            <span class="brand-subtitle">University of Michigan - Dearborn</span>
+          </div>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div style="display: flex; gap: 0.75rem;">
+          <a href="https://github.com/TalhaAKhan2006" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/talha-khan-27b332297/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="mailto:EE.TalhaKhan@gmail.com" class="social-btn" aria-label="Email Me">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Talha Khan. All rights reserved. Designed for performance & clarity.</div>
+        <div>
+          <a href="mailto:EE.TalhaKhan@gmail.com" style="color: var(--accent-cyan); font-weight: 500;">
+            EE.TalhaKhan@gmail.com
+          </a>
+        </div>
+      </div>
     </div>
   </footer>
 
-  <!-- JavaScript File -->
-  <script src="JS/index.js"></script>
-
+  <!-- Core JavaScript -->
+  <script src="JS/main.js"></script>
 </body>
 </html>
